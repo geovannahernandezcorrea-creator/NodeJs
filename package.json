@@ -1,0 +1,16 @@
+{
+    "name": "servidor-node",
+    "version": "1.0.0",
+    "description": "Exercício prático Node.js com rotas",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "express": "^4.22.1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs"
+}
